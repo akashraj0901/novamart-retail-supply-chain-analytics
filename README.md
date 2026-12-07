@@ -146,27 +146,121 @@ It showcases practical analytical skills relevant to:
 - Supply chain reporting
 - Business intelligence
 
-## Key Business Insights
+## 📊 Key Business Insights
 
-Analysis of NovaMart's generated retail dataset covering 2022–2025 revealed the following:
+*Analysis based on NovaMart's synthetic dataset covering January 2022 to December 2025, including 50,000 orders, 5,000 customers, 500 products, 40 suppliers and 8 warehouses.*
 
-### Annual Business Performance
-- Annual revenue remained relatively stable at approximately ₹164–166 crore.
-- Revenue declined by 0.88% in 2023 and 0.18% in 2024, followed by a modest 0.11% recovery in 2025.
-- Gross profit margin remained relatively consistent, between 29.27% and 29.51%.
+### 1. Overall Business Performance
 
-### Category Performance
-- Electronics was the largest revenue-generating category, contributing 27.23% of total revenue.
-- Electronics, Home Appliances, Sports & Fitness, and Furniture together accounted for 83.67% of revenue.
-- Automotive recorded the highest category gross profit margin at 31.38%.
-- Furniture had the lowest category gross profit margin at 26.94%.
+- **Total Revenue:** ₹658.55 crore
+- **Total Gross Profit:** ₹193.43 crore
+- **Overall Gross Profit Margin:** 29.37%
+- **Total Orders:** 50,000
+- **Average Order Value (AOV):** ₹1,31,709.24
 
-### Product Performance
-- Nine of the ten highest-revenue products belonged to Electronics.
-- Keyboard 416 was the highest-revenue product, generating approximately ₹12.01 crore.
-- Wireless Earbuds 57 generated approximately ₹3.78 crore in gross profit, illustrating that revenue rankings and profit rankings can differ.
+### 2. Sales Trends & Time Analysis
 
-*Note: All findings are derived from the project's generated dataset. Gross profit is calculated before operating expenses.*
+- January 2023 recorded the highest monthly revenue at approximately **₹15.44 crore**.
+- October 2023 recorded the highest monthly gross profit at approximately **₹4.52 crore**.
+- February 2023 recorded the lowest monthly revenue and gross profit.
+- Monthly and daily sales analysis was used to identify revenue patterns and high-performing periods.
+- Advanced time-series analysis included month-on-month growth, cumulative revenue, cumulative gross profit and a three-month moving average.
+
+### 3. Category Performance
+
+- **Electronics** was the highest revenue-generating category, contributing approximately **₹179.30 crore**.
+- The top four categories — Electronics, Home Appliances, Sports & Fitness, and Furniture — contributed approximately **83.67% of total revenue**.
+- **Automotive** recorded the highest category gross profit margin at **31.38%**.
+- **Furniture** recorded the lowest category gross profit margin at **26.94%**.
+- Category-level analysis helped compare revenue contribution and profitability across the product portfolio.
+
+### 4. Product Performance
+
+- **Keyboard 416** was the highest revenue-generating product, with approximately **₹12.01 crore** in sales.
+- Keyboard 416 also generated the highest gross profit, approximately **₹4.21 crore**.
+- **Hand Sanitizer 397** recorded a gross profit margin of approximately **44.84%**, demonstrating that high-margin products are not necessarily the highest-revenue products.
+- Pareto analysis showed that approximately **103 products generated 79.85% of total revenue**.
+- Product analysis covered best-selling and worst-selling products, sales quantity, gross profit, profit margins and category-level rankings.
+
+### 5. Customer Analysis
+
+- The top 20% of customers contributed approximately **35.19% of total revenue**.
+- **Farhan Dara** was the highest-revenue customer, generating approximately **₹49.02 lakh** in revenue.
+- Farhan Dara also generated approximately **₹16.39 lakh** in gross profit.
+- Customer analysis included purchase frequency, average order value, repeat purchasing, customer revenue ranking and revenue contribution.
+- Customer revenue concentration analysis helped identify high-value customers and understand their contribution to overall business revenue.
+
+### 6. Inventory & Warehouse Analysis
+
+- **Total Inventory:** 1,009,092 units
+- **Estimated Inventory Value:** ₹150.47 crore
+- **Low-Stock Inventory Records:** 375
+- **Out-of-Stock Inventory Records:** 5
+- **Overstocked Inventory Records:** 2,822 (based on stock being at least three times the reorder level).
+- **Mumbai West Warehouse** held the highest inventory value, approximately **₹20.09 crore**.
+- Inventory analysis covered stock availability, reorder levels, inventory value, warehouse distribution and inventory risk classification.
+
+### 7. Returns Analysis
+
+- **Total Return Records:** 6,883
+- **Total Refund Amount:** Approximately ₹30.18 crore
+- **Orders with at Least One Return:** 6,436
+- **Order-Based Return Rate:** 12.87%
+
+**Most Frequent Return Reasons:**
+
+| Return Reason | Number of Returns |
+|---|---:|
+| Wrong Product | 1,788 |
+| Damaged Product | 1,724 |
+| Changed Mind | 1,699 |
+| Late Delivery | 1,672 |
+
+- Wrong Product was the most frequent return reason.
+- Return analysis covered return reasons, product-level returns, category-level performance, customer return patterns and monthly trends.
+- These findings can help identify opportunities to improve order accuracy, product quality and delivery operations.
+
+### 8. Supplier Performance
+
+- NovaMart's dataset contains **40 suppliers**.
+- **Premium Lifestyle Brands** generated the highest supplier revenue, approximately **₹48.45 crore**.
+- Premium Lifestyle Brands contributed approximately **7.36% of total company revenue**.
+- **Active Sports India** recorded the highest supplier gross profit margin at **39.02%**.
+- Supplier analysis covered products supplied, revenue, gross profit, profit margins, revenue contribution and category-level performance.
+- Supplier performance classification helped compare suppliers based on revenue and profitability.
+
+### 9. Advanced SQL & Business Analysis
+
+Advanced SQL techniques were used to analyse business performance and identify trends:
+
+- **Window Functions:** RANK(), DENSE_RANK(), ROW_NUMBER() and LAG().
+- **CTEs:** Structured multi-step queries for complex business analysis.
+- **Running Totals:** Cumulative revenue and gross profit calculations.
+- **Moving Averages:** Three-month moving average of monthly revenue.
+- **Growth Analysis:** Month-on-month revenue and gross profit comparisons.
+- **Pareto Analysis:** Product revenue contribution and cumulative revenue.
+- **Customer Concentration:** Revenue contribution from top-performing customers.
+- **Performance Comparison:** Identification of periods where revenue growth and profitability moved in different directions.
+
+**Key Finding:** The monthly analysis identified 12 months where revenue increased while gross profit margin declined. This highlights the importance of monitoring profitability alongside revenue growth.
+
+### 10. Business Recommendations
+
+Based on the analysis, the following areas deserve management attention:
+
+1. **Product Strategy:** Focus on high-revenue products while exploring opportunities to scale high-margin products.
+2. **Category Management:** Monitor the profitability of categories with lower gross margins.
+3. **Inventory Optimisation:** Review low-stock and overstocked items to improve stock availability and inventory efficiency.
+4. **Returns Reduction:** Investigate wrong-product and damaged-product returns to improve fulfilment accuracy and product quality.
+5. **Customer Retention:** Develop targeted retention strategies for high-value customers and encourage repeat purchases.
+6. **Supplier Management:** Monitor supplier revenue contribution and gross profit margins to support better sourcing decisions.
+7. **Profitability Monitoring:** Track gross profit margin alongside revenue to identify growth that may be reducing profitability.
+
+### Project Note
+
+This project uses a **synthetically generated dataset** created for portfolio development and analytical practice. All business findings are derived from this dataset and do not represent the actual performance of a real company.
+
+Gross profit is calculated as sales revenue minus product cost, before operating expenses. It should not be interpreted as net profit.
 
 ## How to Explore the Project
 
